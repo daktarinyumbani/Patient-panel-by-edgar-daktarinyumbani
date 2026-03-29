@@ -1,0 +1,155 @@
+# ================================
+# 📱 React Native / Android (IMPORTANT)
+# ================================
+android/app/build/
+android/build/
+android/.gradle/
+android/app/release/
+android/app/debug/
+
+# Binary / build outputs (avoid GitHub errors)
+*.apk
+*.aab
+*.ap_
+*.keystore
+*.jks
+
+# ================================
+# 🍏 iOS / Xcode
+# ================================
+!**/*.xcodeproj
+!**/*.pbxproj
+!**/*.xcworkspacedata
+!**/*.xcsettings
+!**/*.xcscheme
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+xcuserdata
+*.xccheckout
+*.moved-aside
+DerivedData
+*.hmap
+*.ipa
+*.xcuserstate
+project.xcworkspace
+
+# ================================
+# ⚙️ Gradle / Build systems
+# ================================
+/build/
+/.gradle/
+/packages/react-native-gradle-plugin/build/
+/packages/rn-tester/build
+/packages/rn-tester/android/app/.cxx/
+/packages/rn-tester/android/app/build/
+/packages/rn-tester/android/app/gradle/
+/packages/rn-tester/android/app/gradlew
+/packages/rn-tester/android/app/gradlew.bat
+/ReactAndroid/build/
+/ReactAndroid/.cxx/
+/ReactAndroid/gradle/
+/ReactAndroid/gradlew
+/ReactAndroid/gradlew.bat
+/ReactAndroid/hermes-engine/build/
+/template/android/app/build/
+/template/android/build/
+
+# ================================
+# 🧠 Buck
+# ================================
+.buckd
+buck-out
+/.lsp.buckd
+/.lsp-buck-out
+/ReactAndroid/src/main/jni/prebuilt/lib/
+/ReactAndroid/src/main/gen
+
+# ================================
+# 🧰 Android Studio
+# ================================
+.project
+.settings
+.classpath
+.idea
+*.iml
+local.properties
+
+# ================================
+# 🟢 Node / JavaScript
+# ================================
+node_modules/
+*.log
+.nvm
+/bots/node_modules/
+package-lock.json
+
+# React Native / Metro cache
+.expo/
+.expo-shared/
+metro-cache/
+*.bundle
+
+# ================================
+# 🧪 Testing / Coverage
+# ================================
+/coverage
+/third-party
+*.js.meta
+
+# ================================
+# 🍎 macOS
+# ================================
+.DS_Store
+
+# ================================
+# 💎 Ruby / CocoaPods
+# ================================
+/vendor
+/template/vendor
+/template/ios/build/
+/template/ios/Pods/
+/template/ios/Podfile.lock
+/packages/rn-tester/Gemfile.lock
+
+/packages/rn-tester/Pods/*
+!/packages/rn-tester/Pods/__offline_mirrors__
+
+# ================================
+# ⚛️ React Native Codegen
+# ================================
+/React/FBReactNativeSpec/FBReactNativeSpec
+/packages/react-native-codegen/lib
+/ReactCommon/react/renderer/components/rncore/
+/packages/rn-tester/NativeModuleExample/ScreenshotManagerSpec*
+
+# ================================
+# 📦 SDKs
+# ================================
+/sdks/.hermesversion
+/sdks/hermes
+/sdks/download
+
+# ================================
+# 💻 Editors
+# ================================
+.vscode
+.vs
+
+# ================================
+# 📊 Profiling
+# ================================
+*.hprof
+
+# ================================
+# 🌍 Environment / Temp
+# ================================
+.env
+.env.*
+tmp/
+temp/
